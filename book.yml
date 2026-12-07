@@ -4,8 +4,8 @@ book:
   edition: 第六版
   authors: Gayle Laakmann McDowell
   publisher: CareerCup
-  site_url: https://juanniaoxx.github.io/CTCI-Chinese-Version/
-  repo: https://github.com/juanniaoxx/CTCI-Chinese-Version
+  site_url: https://juanniaoxx-books.github.io/CTCI-Chinese-Version/
+  repo: https://github.com/juanniaoxx-books/CTCI-Chinese-Version
 volumes:
   - {"no": "第一卷", zh: "前言", en: "Front Matter"}
   - {"no": "第二卷", zh: "面试准备", en: "Interview Preparation"}
