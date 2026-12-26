@@ -32,6 +32,7 @@ theme:
         name: 切换到浅色模式
   features:
     - navigation.sections
+    - navigation.indexes
     - navigation.top
     - navigation.footer
     - navigation.tracking
@@ -100,8 +101,62 @@ nav:
       - 第 22 章　题目与解答：Java: chapters/ch22.md
       - 第 23 章　题目与解答：数据库: chapters/ch23.md
       - 第 24 章　题目与解答：线程与锁: chapters/ch24.md
-      - 第 25 章　题目与解答：中等难度: chapters/ch25.md
-      - 第 26 章　题目与解答：高难度: chapters/ch26.md
+      - 第 25 章　题目与解答：中等难度:
+          - "章首与导读": chapters/ch25/index.md
+          - "16.1 数字交换（Number Swapper）": chapters/ch25/161-数字交换number-swapper.md
+          - "16.2 单词频率（Word Frequencies）": chapters/ch25/162-单词频率word-frequencies.md
+          - "16.3 交点（Intersection）": chapters/ch25/163-交点intersection.md
+          - "16.4 井字棋获胜（Tic Tac Win）": chapters/ch25/164-井字棋获胜tic-tac-win.md
+          - "16.5 阶乘末尾零（Factorial Zeros）": chapters/ch25/165-阶乘末尾零factorial-zeros.md
+          - "16.6 最小差值（Smallest Difference）": chapters/ch25/166-最小差值smallest-difference.md
+          - "16.7 两数最大值（Number Max）": chapters/ch25/167-两数最大值number-max.md
+          - "16.8 英文整数（English Int）": chapters/ch25/168-英文整数english-int.md
+          - "16.9 运算（Operations）": chapters/ch25/169-运算operations.md
+          - "16.10 在世人数（Living People）": chapters/ch25/1610-在世人数living-people.md
+          - "16.11 跳板（Diving Board）": chapters/ch25/1611-跳板diving-board.md
+          - "16.12 XML 编码（XML Encoding）": chapters/ch25/1612-xml-编码xml-encoding.md
+          - "16.13 平分正方形（Bisect Squares）": chapters/ch25/1613-平分正方形bisect-squares.md
+          - "16.14 最佳直线（Best Line）": chapters/ch25/1614-最佳直线best-line.md
+          - "16.15 猜色游戏（Master Mind）": chapters/ch25/1615-猜色游戏master-mind.md
+          - "16.16 子数组排序（Sub Sort）": chapters/ch25/1616-子数组排序sub-sort.md
+          - "16.17 连续子序列（Contiguous Sequence）": chapters/ch25/1617-连续子序列contiguous-sequence.md
+          - "16.18 模式匹配（Pattern Matching）": chapters/ch25/1618-模式匹配pattern-matching.md
+          - "16.19 池塘大小（Pond Sizes）": chapters/ch25/1619-池塘大小pond-sizes.md
+          - "16.20 T9（T9）": chapters/ch25/1620-t9t9.md
+          - "16.21 交换使和相等（Sum Swap）": chapters/ch25/1621-交换使和相等sum-swap.md
+          - "16.22 兰顿蚂蚁（Langton's Ant）": chapters/ch25/1622-兰顿蚂蚁langtons-ant.md
+          - "16.23 由 Rand5 生成 Rand7（Rand7 from Rand5）": chapters/ch25/1623-由-rand5-生成-rand7rand7-from-rand5.md
+          - "16.24 和为定值的数对（Pairs with Sum）": chapters/ch25/1624-和为定值的数对pairs-with-sum.md
+          - "16.25 LRU 缓存（LRU Cache）": chapters/ch25/1625-lru-缓存lru-cache.md
+          - "16.26 计算器（Calculator）": chapters/ch25/1626-计算器calculator.md
+      - 第 26 章　题目与解答：高难度:
+          - "章首与导读": chapters/ch26/index.md
+          - "17.1 不用加号做加法（Add Without Plus）": chapters/ch26/171-不用加号做加法add-without-plus.md
+          - "17.2 洗牌（Shuffle）": chapters/ch26/172-洗牌shuffle.md
+          - "17.3 随机集合（Random Set）": chapters/ch26/173-随机集合random-set.md
+          - "17.4 缺失的数字（Missing Number）": chapters/ch26/174-缺失的数字missing-number.md
+          - "17.5 字母与数字（Letters and Numbers）": chapters/ch26/175-字母与数字letters-and-numbers.md
+          - "17.6 数 2 的个数（Count of 2s）": chapters/ch26/176-数-2-的个数count-of-2s.md
+          - "17.7 婴儿名字（Baby Names）": chapters/ch26/177-婴儿名字baby-names.md
+          - "17.8 马戏团叠塔（Circus Tower）": chapters/ch26/178-马戏团叠塔circus-tower.md
+          - "17.9 第 k 个倍数（Kth Multiple）": chapters/ch26/179-第-k-个倍数kth-multiple.md
+          - "17.10 多数元素（Majority Element）": chapters/ch26/1710-多数元素majority-element.md
+          - "17.11 单词距离（Word Distance）": chapters/ch26/1711-单词距离word-distance.md
+          - "17.12 BiNode（BiNode）": chapters/ch26/1712-binodebinode.md
+          - "17.13 重新加空格（Re-Space）": chapters/ch26/1713-重新加空格re-space.md
+          - "17.14 最小的 K 个数（Smallest K）": chapters/ch26/1714-最小的-k-个数smallest-k.md
+          - "17.15 最长单词（Longest Word）": chapters/ch26/1715-最长单词longest-word.md
+          - "17.16 按摩师（The Masseuse）": chapters/ch26/1716-按摩师the-masseuse.md
+          - "17.17 多字符串查找（Multi Search）": chapters/ch26/1717-多字符串查找multi-search.md
+          - "17.18 最短超序列（Shortest Supersequence）": chapters/ch26/1718-最短超序列shortest-supersequence.md
+          - "17.19 缺失的两个数（Missing Two）": chapters/ch26/1719-缺失的两个数missing-two.md
+          - "17.20 持续中位数（Continuous Median）": chapters/ch26/1720-持续中位数continuous-median.md
+          - "17.21 直方图的水量（Volume of Histogram）": chapters/ch26/1721-直方图的水量volume-of-histogram.md
+          - "17.22 单词转换（Word Transformer）": chapters/ch26/1722-单词转换word-transformer.md
+          - "17.23 最大黑方块（Max Black Square）": chapters/ch26/1723-最大黑方块max-black-square.md
+          - "17.24 最大子矩阵（Max Submatrix）": chapters/ch26/1724-最大子矩阵max-submatrix.md
+          - "17.25 单词矩形（Word Rectangle）": chapters/ch26/1725-单词矩形word-rectangle.md
+          - "17.26 稀疏相似度（Sparse Similarity）": chapters/ch26/1726-稀疏相似度sparse-similarity.md
   - 第四卷　进阶与附录:
       - 第 27 章　进阶话题: chapters/ch27.md
       - 第 28 章　代码库: chapters/ch28.md
@@ -144,3 +199,4 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/chapter-redirect.js
