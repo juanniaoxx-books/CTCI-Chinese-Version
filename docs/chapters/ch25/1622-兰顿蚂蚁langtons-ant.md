@@ -1,5 +1,5 @@
 ---
-title: "16.22 兰顿蚂蚁（Langton's Ant）"
+title: "16.22 兰顿蚂蚁（Langton&#x27;s Ant）"
 ---
 
 <div class="section-context"><a class="section-back" href="../"><span aria-hidden="true">←</span> 第 25 章目录</a><span>第 25 章 题目与解答：中等难度</span></div>

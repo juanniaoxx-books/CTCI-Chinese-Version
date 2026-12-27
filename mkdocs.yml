@@ -124,7 +124,7 @@ nav:
           - "16.19 池塘大小（Pond Sizes）": chapters/ch25/1619-池塘大小pond-sizes.md
           - "16.20 T9（T9）": chapters/ch25/1620-t9t9.md
           - "16.21 交换使和相等（Sum Swap）": chapters/ch25/1621-交换使和相等sum-swap.md
-          - "16.22 兰顿蚂蚁（Langton's Ant）": chapters/ch25/1622-兰顿蚂蚁langtons-ant.md
+          - "16.22 兰顿蚂蚁（Langton&#x27;s Ant）": chapters/ch25/1622-兰顿蚂蚁langtons-ant.md
           - "16.23 由 Rand5 生成 Rand7（Rand7 from Rand5）": chapters/ch25/1623-由-rand5-生成-rand7rand7-from-rand5.md
           - "16.24 和为定值的数对（Pairs with Sum）": chapters/ch25/1624-和为定值的数对pairs-with-sum.md
           - "16.25 LRU 缓存（LRU Cache）": chapters/ch25/1625-lru-缓存lru-cache.md
@@ -199,4 +199,5 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/footnote.js
   - assets/js/chapter-redirect.js

@@ -8,7 +8,7 @@ title: "第 25 章 题目与解答：中等难度"
 
 <div class="chap-meta"><span>约 2.6 万字</span><span>阅读约 60 分钟</span><span>图 5 · 表 4</span></div>
 
-> 原书章节：Moderate（原书第 16 章）
+> 原书章节：Moderate（原书[第 16 章](../ch16.md)）
 > 阅读方式：题目直接阅读；「提示」与「查看解答」默认折叠，点击即可展开。
 
 <div class="chapter-map-note">本章篇幅较长，正文已按小节分页，当前页只加载本章开头内容。可按原书顺序阅读，也可直接跳到需要的小节。</div>
